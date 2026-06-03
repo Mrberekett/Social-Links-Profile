@@ -1,0 +1,114 @@
+@font-face {
+    font-family: "Inter";
+    src: url(assets/fonts/Inter-VariableFont_slnt\,wght.ttf);
+}
+
+@font-face {
+    font-family: "Inter-Bold";
+    src: url(assets/fonts/static/Inter-Bold.ttf);
+}
+
+@font-face {
+    font-family: "Inter-Regular";
+    src: url(assets/fonts/static/Inter-Regular.ttf);
+}
+
+@font-face {
+    font-family: "Inter-SemiBold";
+    src: url(assets/fonts/static/Inter-SemiBold.ttf);
+}
+
+/* Reseting the Defaults */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main Content Style */
+
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: hsl(0, 0%, 8%);
+    font-family: "Inter";
+}
+
+main{
+    background-color: hsl(0, 0%, 12%);
+    padding: 30px;
+    border-radius: 15px;
+    /* text-align: center; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 375px;
+}
+main .img-and-description{
+    text-align: center;
+}
+main .img-and-description img{
+    width: 70px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+main .img-and-description .profile-name{
+    color: hsl(0, 0%, 100%);
+    font-size: 1.2rem;
+    font-family: "Inter-Regular";
+    margin-bottom: 5px;
+}
+
+main .img-and-description .profile-location{
+    color: hsl(75, 94%, 57%);
+    font-family: "Inter-Bold";
+    font-size: 0.7rem;
+}
+body .profile-title{
+    color: hsl(0, 0%, 100%);
+    font-family: "Inter";
+    font-weight: 300;
+    font-size: 11px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    padding: 0 0.8rem;
+}
+body .social-link-container{
+    width: 100%;
+}
+body .social-link-container ul{
+    list-style-type: none;
+    color: hsl(0, 0%, 100%);
+    font-family: "Inter-Bold";
+    font-size: 11px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+body .social-link-container ul li{
+    margin-top: 10px;
+    background-color: hsl(0, 0%, 20%);
+    padding: 10px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+body .social-link-container ul li:hover{
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 20%)
+}
+
+/* Responsivness */
+
+@media (max-width : 375px) {
+    main{
+        max-width: 375px;
+        margin: 0 10px;
+    }
+}
